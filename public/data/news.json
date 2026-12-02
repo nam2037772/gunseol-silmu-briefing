@@ -1,6 +1,94 @@
 [
   {
     "source": "국토교통부",
+    "category": "건설기술",
+    "title": "건설신기술 보호기간 연장(2805)",
+    "date": "2026-12-03",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270406&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "스마트물류센터 인증 공고(2026년 제4호)",
+    "date": "2026-12-03",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270670&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인 (울산다운2 고령자복지주택)",
+    "date": "2026-12-03",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270631&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "건설기술",
+    "title": "건설신기술 지정 신청(2850)",
+    "date": "2026-12-03",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270584&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "삼성~동탄 광역급행철도 건설사업 준공(부분) 시설물별",
+    "date": "2026-12-03",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270601&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "2026년도 건물·교통·건설업부문 온실가스 목표관리업체 지정 변경 및 취소",
+    "date": "2026-12-03",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270558&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인 (울산다운2 공공주택지구 내 A-7BL)",
+    "date": "2026-12-03",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270632&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "강원 수열에너지 융복합 클러스터 투자선도지구 지정(변경)",
+    "date": "2026-12-03",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270604&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
     "category": "안전",
     "title": "화물차 바퀴이탈 사고 막는다 … 가변축 정기점검 의무화",
     "date": "2026-12-02",
@@ -181,6 +269,17 @@
     "title": "[공지사항] 제22회 건축의 날 개최",
     "date": "2026-12-02",
     "url": "https://www.kira.or.kr/jsp/main/01/01.jsp?mode=read&ba_id=265682",
+    "tags": [
+      "건축",
+      "협회"
+    ]
+  },
+  {
+    "source": "대한건축사협회",
+    "category": "최신공지",
+    "title": "[공지사항] 협회 제35대 회장선거 선거인명부 열람 및 이의신청 공고",
+    "date": "2026-12-02",
+    "url": "https://www.kira.or.kr/jsp/main/01/01.jsp?mode=read&ba_id=265690",
     "tags": [
       "건축",
       "협회"
@@ -551,17 +650,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공공기관",
-    "title": "자율주행자동차 시범운행지구 운영성과(‘25년) 평가결과 공고",
-    "date": "2026-11-29",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270598&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "법령·고시",
     "title": "도로구역 결정(변경) 고시(토지세목고시)[고속국도 제29호 세종포천선(세종-안성) 건설공사]",
     "date": "2026-11-27",
@@ -606,17 +694,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공공기관",
-    "title": "[인천국제공항 T2 북측 추가 유도선 개선 사업] 타당성 평가 보고서 검토 결",
-    "date": "2026-11-27",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270595&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "정책·제도",
     "title": "[설명] 필름식 번호판 개정 기준은 1년 전 확정·발령되었으며, 개정 기준 반사필름은 정상적으로 공급되고 있습니다.",
     "date": "2026-11-27",
@@ -650,17 +727,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공공기관",
-    "title": "「빈집 및 소규모주택 정비사업 정비지원기구」 지정",
-    "date": "2026-11-27",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270605&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "정책·제도",
     "title": "「광주 자율주행 실증도시」 , 30일 ‘1호 차량’ 실제 도로 달린다",
     "date": "2026-11-27",
@@ -690,17 +756,6 @@
     "tags": [
       "건설",
       "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "화성-안성 고속도로 민간투자사업 전략환경영향평가서 초안(기후변화영향평가서 초안 포함) 공람 및 설명회 개최",
-    "date": "2026-11-26",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270539&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
     ]
   },
   {
@@ -770,17 +825,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "2026년 제4차 국립도시건축박물관 공개구입 예정자료 화상 공개",
-    "date": "2026-11-26",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270592&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
     "source": "대한건설협회",
     "category": "최신공지",
     "title": "[2026-8-1] 2027년도 시공능력평가 교재 외 2종 제작 및 배송 입찰 재공고",
@@ -800,17 +844,6 @@
     "tags": [
       "건설",
       "협회"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "성남금토2 공공주택지구 전략환경영향평가서 초안에 대한 주민 등의 의견 수렴 결과 및 반영 여부 공개",
-    "date": "2026-11-25",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270553&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
     ]
   },
   {
@@ -1259,17 +1292,6 @@
     "title": "건설신기술 지정 신청(2846)",
     "date": "2026-11-16",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270383&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "건설기술",
-    "title": "건설신기술 보호기간 연장(2805)",
-    "date": "2026-11-16",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270406&mode=view&src=text&kw=000001",
     "tags": [
       "건설",
       "공공"
@@ -2101,17 +2123,6 @@
     ]
   },
   {
-    "source": "대한건축사협회",
-    "category": "최신공지",
-    "title": "[공지사항] 직원채용 공고 안내",
-    "date": "2026-10-20",
-    "url": "https://www.kira.or.kr/jsp/main/01/01.jsp?mode=read&ba_id=265080",
-    "tags": [
-      "건축",
-      "협회"
-    ]
-  },
-  {
     "source": "CSI",
     "category": "안전",
     "title": "국토안전관리원 사칭 피해 주의 안내",
@@ -2183,17 +2194,6 @@
     "title": "건설사고분석 보고서(2026년 상반기 건설사고)",
     "date": "2026-10-16",
     "url": "https://www.csi.go.kr/community/dataOnlyView.do?bbs_id=data&bbt_no=149299",
-    "tags": [
-      "안전",
-      "건설"
-    ]
-  },
-  {
-    "source": "CSI",
-    "category": "안전",
-    "title": "2026년도 건설공사 참여자의 안전관리 수준평가 결과열람 및 이의신청 안내",
-    "date": "2026-10-15",
-    "url": "https://www.csi.go.kr/community/noticeOnlyView.do?bbs_id=noti&bbt_no=149275",
     "tags": [
       "안전",
       "건설"
