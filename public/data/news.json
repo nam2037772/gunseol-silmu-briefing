@@ -1,6 +1,61 @@
 [
   {
     "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공개발용 토지비축사업계획 변경승인(문경역세권 도시개발사업 사업용지 비축사업)",
+    "date": "2026-12-08",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270621&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공개발용 토지비축사업계획 변경승인(광주송정역 KTX 투자선도지구 비축사업)",
+    "date": "2026-12-08",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270620&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "과천지식정보타운 공공주택지구 지구계획 변경(17차) 승인",
+    "date": "2026-12-08",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270583&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "안전",
+    "title": "공공개발용 토지비축사업계획 변경승인(00비행장 탄약고 안전구역 확보사업)",
+    "date": "2026-12-08",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270618&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공개발용 토지비축사업계획 변경승인(칠북-북면 도로사업용지 비축사업)",
+    "date": "2026-12-08",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270619&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
     "category": "법령·고시",
     "title": "스마트물류센터 인증 취소 고시",
     "date": "2026-12-07",
@@ -118,6 +173,72 @@
     "tags": [
       "건설",
       "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "안전",
+    "title": "“철도 안전 사각지대 없앤다” 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
+    "date": "2026-12-07",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092708&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "[설명] 매입임대주택은 다양한 취약계층 전반에 공급되고 있습니다.",
+    "date": "2026-12-07",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092710&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "‘세계의 시선이 대한민국으로, 여행의 발길이 지역으로’, 2028년 방한객 3천만 명 시대 연다",
+    "date": "2026-12-07",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092709&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "대한건축사협회",
+    "category": "최신공지",
+    "title": "[공지사항] 2026 대한건축사협회 대학(원)생 모듈러건축 공모전 1차 합격자 발표",
+    "date": "2026-12-07",
+    "url": "https://www.kira.or.kr/jsp/main/01/01.jsp?mode=read&ba_id=265745",
+    "tags": [
+      "건축",
+      "협회"
+    ]
+  },
+  {
+    "source": "CSI",
+    "category": "안전",
+    "title": "스마트 안전 기상반 기능사용 메뉴얼",
+    "date": "2026-12-07",
+    "url": "https://www.csi.go.kr/community/noticeOnlyView.do?bbs_id=noti&bbt_no=149783",
+    "tags": [
+      "안전",
+      "건설"
+    ]
+  },
+  {
+    "source": "CSI",
+    "category": "안전",
+    "title": "동절기 콘크리트공사 핵심가이드",
+    "date": "2026-12-07",
+    "url": "https://www.csi.go.kr/community/noticeOnlyView.do?bbs_id=noti&bbt_no=149782",
+    "tags": [
+      "안전",
+      "건설"
     ]
   },
   {
@@ -550,50 +671,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "2026년 10,11월 골재채취 능력평가(수시) 결과 공시",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270687&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "프로젝트 부동산투자회사 설립신고 수리 공고(㈜코람코개발앵커제1호프로젝트위탁관리자부동산투자회사)",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270703&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "부동산투자회사 변경인가 신청사실 공고(㈜코람코가치투자양지위탁관리부동산투자회사)",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270705&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "프로젝트 부동산투자회사 설립신고 수리 공고(㈜신세계동서울프로젝트위탁관리부동산투자회사)",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270704&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
     "source": "CSI",
     "category": "안전",
     "title": "&apos;26년 건설공사 및 시설물 등 안전점검표 배포(동절기 대비)",
@@ -753,28 +830,6 @@
     "title": "12월 17일부터 1년 6개월간소규모 주거용건축물 양성화 시행",
     "date": "2026-12-01",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092678&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "지역에 활력을 불어넣은 도시재생, 성과와 미래 나눈다",
-    "date": "2026-12-01",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092676&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "올해의 좋은 건축, 한자리에서 만나다",
-    "date": "2026-12-01",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092675&src=text&kw=000004",
     "tags": [
       "건설",
       "정책"
@@ -1672,17 +1727,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "안전",
-    "title": "「철도차량 형식승인제도 개선방안」 추진 “철도차량 안전은 꼼꼼하게, 검사는 효율적으로”",
-    "date": "2026-11-10",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092577&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
     "source": "대한건설협회",
     "category": "안전",
     "title": "건설현장 추락사고 예방을 위한 안전관리 강화 협조요청",
@@ -1856,17 +1900,6 @@
     "tags": [
       "건축",
       "협회"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "안전",
-    "title": "철도안전법 위반 철도운영기관 및 철도차량 정비조직 등에 과징금 부과 의결",
-    "date": "2026-11-05",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092565&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
     ]
   },
   {
@@ -2146,17 +2179,6 @@
   },
   {
     "source": "대한건축사협회",
-    "category": "최신공지",
-    "title": "[공지사항] 「교육시설 사전기획 전문가 교육과정」11월 집합교육 실시안내",
-    "date": "2026-10-21",
-    "url": "https://www.kira.or.kr/jsp/main/01/01.jsp?mode=read&ba_id=265093",
-    "tags": [
-      "건축",
-      "협회"
-    ]
-  },
-  {
-    "source": "대한건축사협회",
     "category": "AI·디지털",
     "title": "[공지사항] 제1차「REVIT을 활용한 BIM교육과정」교육대상자 공고",
     "date": "2026-10-21",
@@ -2175,28 +2197,6 @@
     "tags": [
       "건설",
       "정책"
-    ]
-  },
-  {
-    "source": "대한건설협회",
-    "category": "정책·제도",
-    "title": "[26.10.21] 대한건설협회, ‘일간지 출입기자단 간담회’개최",
-    "date": "2026-10-21",
-    "url": "https://www.cak.or.kr/lay1/bbs/S1T9C12/A/2/view.do?article_seq=161994",
-    "tags": [
-      "건설",
-      "협회"
-    ]
-  },
-  {
-    "source": "CSI",
-    "category": "안전",
-    "title": "국토안전관리원 사칭 피해 주의 안내",
-    "date": "2026-10-20",
-    "url": "https://www.csi.go.kr/community/noticeOnlyView.do?bbs_id=noti&bbt_no=149319",
-    "tags": [
-      "안전",
-      "건설"
     ]
   }
 ]
