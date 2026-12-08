@@ -2,6 +2,39 @@
   {
     "source": "국토교통부",
     "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경 승인(전주동서학)",
+    "date": "2026-12-09",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270707&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "자율주행자동차 시범운행지구 지정",
+    "date": "2026-12-09",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270702&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "법령·고시",
+    "title": "인천국제공항 조류유인환경 관리구역 지형도면 고시",
+    "date": "2026-12-09",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270676&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
     "title": "공공개발용 토지비축사업계획 변경승인(문경역세권 도시개발사업 사업용지 비축사업)",
     "date": "2026-12-08",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270621&mode=view&src=text&kw=000001",
@@ -82,6 +115,17 @@
     "title": "지적도와 토지대장을 합친 지적통합증명부 도입",
     "date": "2026-12-08",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092711&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "AI·디지털",
+    "title": "“디지털 건설기준으로, 설계·시공을 보다 효율적이고 안전하게”",
+    "date": "2026-12-08",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092714&src=text&kw=000004",
     "tags": [
       "건설",
       "정책"
@@ -577,28 +621,6 @@
     "title": "2026년도 건물·교통·건설업부문 온실가스 목표관리업체 지정 변경 및 취소",
     "date": "2026-12-03",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270558&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "공공주택건설 사업계획 변경승인 (울산다운2 공공주택지구 내 A-7BL)",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270632&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "강원 수열에너지 융복합 클러스터 투자선도지구 지정(변경)",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270604&mode=view&src=text&kw=000001",
     "tags": [
       "건설",
       "공공"
@@ -2046,17 +2068,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "법령·고시",
-    "title": "대구경북통합신공항 민항 건설사업 기본계획 변경 고시",
-    "date": "2026-10-30",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270167&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
     "source": "대한건축사협회",
     "category": "최신공지",
     "title": "[공지사항] 2026년도 하반기 APEC등록건축사 신규등록 및 등록갱신 계획 공고",
@@ -2186,17 +2197,6 @@
     "tags": [
       "건축",
       "협회"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "AI·디지털",
-    "title": "항공·디지털 복합재난 대비해 국민안전 지킨다, 21일부터 이틀간 복합재난 대응훈련",
-    "date": "2026-10-21",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092510&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
     ]
   }
 ]
