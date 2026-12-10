@@ -1,6 +1,138 @@
 [
   {
     "source": "국토교통부",
+    "category": "안전",
+    "title": "부산역 승강장 침하 원인 규명… 보수·보강으로 안전관리 강화",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092721&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "[해명] 2차 공공기관 지방이전 계획의 발표 시기 및 종전부동산 처리 방안은 확정된 바 없습니다.",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092722&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인(인천남동도시첨단 A-1BL)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270724&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인 (서울노원)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270745&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "대구연경 공공주택지구 지구계획 변경(16차) 승인",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270741&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인 (국토지리정보원 공공청사 및 행복주택)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270725&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "유료도로 통행료의 수납에 관한 공고",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270661&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인 (충북혁신 클러스터)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270723&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "건설기술",
+    "title": "건설신기술 보호기간 연장 신청(2840)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270660&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "건설기술",
+    "title": "건설신기술 보호기간 연장(2808)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270641&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "건설기술",
+    "title": "건설신기술 지정(2768)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270642&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "남양주다산지금 공공주택지구 지구계획 변경(15차) 승인",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270744&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
     "category": "공공기관",
     "title": "공공주택건설 사업계획 변경 승인(전주동서학)",
     "date": "2026-12-09",
@@ -572,39 +704,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "서부권 광역급행철도 건설사업 전략환경영향평가항목 등 결정내용 공개",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270721&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "부동산투자회사 변경등록 공고(㈜민간임대허브제4호위탁관리부동산투자회사)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270730&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "부동산투자회사 변경등록 공고(㈜민간임대허브제5호위탁관리부동산투자회사)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270731&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
     "source": "대한건설협회",
     "category": "정책·제도",
     "title": "[26.12.04] 2025년 결산 건설업 경영분석 공표",
@@ -683,54 +782,10 @@
   },
   {
     "source": "국토교통부",
-    "category": "공공기관",
-    "title": "스마트물류센터 인증 공고(2026년 제4호)",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270670&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "공공주택건설 사업계획 변경승인 (울산다운2 고령자복지주택)",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270631&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "건설기술",
     "title": "건설신기술 지정 신청(2850)",
     "date": "2026-12-03",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270584&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "삼성~동탄 광역급행철도 건설사업 준공(부분) 시설물별",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270601&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "2026년도 건물·교통·건설업부문 온실가스 목표관리업체 지정 변경 및 취소",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270558&mode=view&src=text&kw=000001",
     "tags": [
       "건설",
       "공공"
@@ -819,17 +874,6 @@
     "title": "[참고]「철도유휴부지법」 제정안 국회 본회의 통과",
     "date": "2026-12-03",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092690&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "[참고] ’27년 국토교통부 예산 역대 최대 69.4조원 확정",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092689&src=text&kw=000004",
     "tags": [
       "건설",
       "정책"
@@ -1684,17 +1728,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "안전",
-    "title": "한파·폭설 대비 전국 건설현장 2,946곳 안전점검",
-    "date": "2026-11-13",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092598&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "건설기술",
     "title": "건설신기술 지정 신청(2839)",
     "date": "2026-11-12",
@@ -2164,39 +2197,6 @@
     "tags": [
       "건축",
       "협회"
-    ]
-  },
-  {
-    "source": "CSI",
-    "category": "안전",
-    "title": "2026년 안전관리계획서 길라잡이 교육 안내[10차]",
-    "date": "2026-10-26",
-    "url": "https://www.csi.go.kr/community/noticeOnlyView.do?bbs_id=noti&bbt_no=149375",
-    "tags": [
-      "안전",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "건설기술",
-    "title": "건설신기술 지정 신청(2832)",
-    "date": "2026-10-22",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270151&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "건설기술",
-    "title": "건설신기술 지정 신청(2834)",
-    "date": "2026-10-22",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270163&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
     ]
   }
 ]
