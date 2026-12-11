@@ -1,6 +1,61 @@
 [
   {
     "source": "국토교통부",
+    "category": "공공기관",
+    "title": "고양창릉 공공주택지구 지구계획 변경(5차) 승인",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270743&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "법령·고시",
+    "title": "일반철도 진입로 및 방재구난지역 건설공사 실시계획(변경) 고시",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270666&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "「2027년 도시재생혁신지구(국가시범지구)」공모 공고",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270784&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인(수원당수 A-5BL)",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270719&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "CSI",
+    "category": "안전",
+    "title": "2026_안전점검 결과보고서 주요 질의 사례",
+    "date": "2026-12-11",
+    "url": "https://www.csi.go.kr/community/noticeOnlyView.do?bbs_id=noti&bbt_no=149815",
+    "tags": [
+      "안전",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
     "category": "안전",
     "title": "부산역 승강장 침하 원인 규명… 보수·보강으로 안전관리 강화",
     "date": "2026-12-10",
@@ -173,6 +228,28 @@
     "tags": [
       "건설",
       "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "안전",
+    "title": "주거복지사, 공인중개사도 이웃 지키는 복지 안전망 역할 수행한다",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092725&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "‘27년 문화선도산단 선정 합동 공모 추진",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092724&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
     ]
   },
   {
@@ -639,43 +716,10 @@
   },
   {
     "source": "국토교통부",
-    "category": "공공기관",
-    "title": "충청북도 영동 레인보우 힐링타운 투자선도지구 지정(변경)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270622&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "전남광주통합특별시 진도 해양복합관광 투자선도지구 지정(변경)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270624&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "건설기술",
     "title": "건설신기술 지정(2782)",
     "date": "2026-12-04",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270593&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "전남광주통합특별시 함평 축산특화산업 투자선도지구 지정(변경)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270625&mode=view&src=text&kw=000001",
     "tags": [
       "건설",
       "공공"
@@ -874,17 +918,6 @@
     "title": "’26년 스마트도시 ‘인증’ 경남 김해, 서울 서초 등 8개 도시 선정",
     "date": "2026-12-03",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092688&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "지방공항에서도 튀르키예 직항길 넓어진다",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092687&src=text&kw=000004",
     "tags": [
       "건설",
       "정책"
@@ -1650,17 +1683,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "안전",
-    "title": "국토부, 반복되는 철도사고·운행장애 예방에 관계기관 및 전문가 역량 결집",
-    "date": "2026-11-16",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092603&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
     "source": "대한건축사협회",
     "category": "AI·디지털",
     "title": "[공지사항] [신청 마감] 2027 SketchUp 및 Chaos AI 건축디자인 워크플로우 특별세미나 개최 안내",
@@ -2134,17 +2156,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "법령·고시",
-    "title": "도로구역 결정(변경) 및 지형도면 고시(상서 하이패스IC)",
-    "date": "2026-10-30",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270176&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
     "source": "대한건축사협회",
     "category": "최신공지",
     "title": "[공지사항] 2026년도 하반기 APEC등록건축사 신규등록 및 등록갱신 계획 공고",
@@ -2185,17 +2196,6 @@
     "url": "https://www.cak.or.kr/lay1/bbs/S1T9C11/A/1/view.do?article_seq=162049",
     "tags": [
       "건설",
-      "협회"
-    ]
-  },
-  {
-    "source": "대한건축사협회",
-    "category": "AI·디지털",
-    "title": "[공지사항] 제6,7차『생성형 AI를 활용한 건축 디자인 크리에이티브(초중급)』교육생 모집공고",
-    "date": "2026-10-26",
-    "url": "https://www.kira.or.kr/jsp/main/01/01.jsp?mode=read&ba_id=265138",
-    "tags": [
-      "건축",
       "협회"
     ]
   }
