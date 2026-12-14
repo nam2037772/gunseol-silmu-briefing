@@ -1,6 +1,61 @@
 [
   {
     "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "한국형 통합교통시스템(K-MaaS),민간 여행 플랫폼 연계 “원스톱 여행 시대 연다”",
+    "date": "2026-12-14",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092732&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "안전",
+    "title": "가덕도신공항, 설계부터 건설 안전·품질 챙긴다",
+    "date": "2026-12-14",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092731&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "지방공항, 지역관광의 새 미래 열다",
+    "date": "2026-12-14",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092733&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "타워크레인 검사대행자 지정취소",
+    "date": "2026-12-14",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270769&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "법령·고시",
+    "title": "제5차 철도산업발전기본계획(‘26~‘30) 수립 고시",
+    "date": "2026-12-14",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270749&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
     "category": "공공기관",
     "title": "고양창릉 공공주택지구 지구계획 변경(5차) 승인",
     "date": "2026-12-11",
@@ -137,6 +192,17 @@
     "title": "’27년 개관할 국립도시건축박물관, 서울에서 미리 만난다",
     "date": "2026-12-11",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092728&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "안전",
+    "title": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092729&src=text&kw=000004",
     "tags": [
       "건설",
       "정책"
@@ -606,17 +672,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공공기관",
-    "title": "성남금토 공공주택지구 지정 변경(4차), 지구계획 변경(6차) 및 주택지구 밖의 사업 변경(3차) 승인",
-    "date": "2026-12-07",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270627&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "정책·제도",
     "title": "국토부, 도심항공교통 상용화 준비 본격화... 서비스 예정 노선에서 실증한다",
     "date": "2026-12-07",
@@ -892,32 +947,10 @@
   },
   {
     "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "김용석 대광위원장,“인천계양·부천대장 주요 교통시설 적기 구축에 총력”",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092697&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "안전",
     "title": "[참고] 2027년 화물자동차 안전운임 확정",
     "date": "2026-12-03",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092696&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "[참고] 새만금국제공항 기본계획 취소 판결에 상고",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092693&src=text&kw=000004",
     "tags": [
       "건설",
       "정책"
@@ -1551,17 +1584,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "안전",
-    "title": "건설현장 사망사고 재발 막는다… 안전관리 강화 총력",
-    "date": "2026-11-18",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092612&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
     "source": "CSI",
     "category": "안전",
     "title": "시스템 작업 안내(2026-11-18 18:00 ~ 20:00)",
@@ -1589,17 +1611,6 @@
     "title": "「주택법 시행령」 개정안, 국무회의 의결",
     "date": "2026-11-17",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092610&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "안전",
-    "title": "항공안전 조직 개편안, 국무회의 의결",
-    "date": "2026-11-17",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092609&src=text&kw=000004",
     "tags": [
       "건설",
       "정책"
@@ -2139,17 +2150,6 @@
     "title": "제2차 기반시설관리 기본계획(2026~2030) 수립 관보 고시",
     "date": "2026-10-30",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270237&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "법령·고시",
-    "title": "[고시]서울 신길2 도심 공공주택 복합지구의 지정 변경(2차) 및 지형도면등의 고시",
-    "date": "2026-10-30",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270220&mode=view&src=text&kw=000001",
     "tags": [
       "건설",
       "공공"
