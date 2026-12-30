@@ -1,6 +1,193 @@
 [
   {
     "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "태릉CC부터 쪽방촌 사업까지 속도 낸다…도심 사업 곳곳 본궤도",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092824&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "‘26년 하반기 특화주택 공모사업 선정결과",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092821&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "국민 주거안정을 위한 공적임대주택 공급에 속도를 낸다",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092819&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "’27년 적용 건설공사 표준품셈·표준시장단가 공고",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092823&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "법령·고시",
+    "title": "현장 실무역량을 갖춘 건축전문가 육성 「건축사법」 하위법령 개정안 입법예고",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092822&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "공항에선 로봇이 주차하고, 재난현장엔 병원이 찾아간다",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092820&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "법령·고시",
+    "title": "한국산업표준(KS) 제정 예고고시",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270989&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "서울천왕2 국민임대주택단지 예정지구 지정 변경(25차) 및 실시계획 변경(23차) 승인",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270916&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인(안산장상 A-12BL)",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270999&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "강원 횡성 미래모빌리티 거점특화단지 투자선도지구 지정(안)",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=271035&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "동두천∼연천 복선전철 건설사업 실시계획 변경 승인",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=271025&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "법령·고시",
+    "title": "도로구역 결정(변경) 및 지형도면 고시(경부선 독립기념관 IC 개선공사)",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270993&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 승인 취소(경산대임 A-4BL)",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=271094&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "강원대 캠퍼스 혁신파크 도시첨단산업단지 산업단지계획 변경",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=271065&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인(대구대명)",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=271093&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공공기관",
+    "title": "공공주택건설 사업계획 변경승인(안산신길2 A-2BL)",
+    "date": "2026-12-30",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=271049&mode=view&src=text&kw=000001",
+    "tags": [
+      "건설",
+      "공공"
+    ]
+  },
+  {
+    "source": "CSI",
+    "category": "안전",
+    "title": "울산 화력발전소 붕괴사고 사고조사 보고서",
+    "date": "2026-12-30",
+    "url": "https://www.csi.go.kr/community/dataOnlyView.do?bbs_id=data&bbt_no=150006",
+    "tags": [
+      "안전",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
     "category": "공공기관",
     "title": "용인 첨단시스템반도체 클러스터 국가산업단지 산업단지계획 (2차)변경 및 지형도면",
     "date": "2026-12-29",
@@ -217,6 +404,28 @@
     "tags": [
       "건축",
       "협회"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "받아 쓰던 지구 자전 정보, 이제 직접 만든다",
+    "date": "2026-12-29",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092817&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "정책·제도",
+    "title": "[차관동정] 김이탁 제1차관, “제주도민이 체감할 수 있는 발전 방안, 관계부처와 조속히 마련”",
+    "date": "2026-12-29",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092818&src=text&kw=000004",
+    "tags": [
+      "건설",
+      "정책"
     ]
   },
   {
@@ -463,17 +672,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공공기관",
-    "title": "부전~마산 복선전철 민간투자시설사업 실시계획 변경(21차)",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270905&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "법령·고시",
     "title": "화성병점복합타운 도시개발사업 개발계획 수립(변경), 실시계획(변경) 인가 및 지형도면 고시",
     "date": "2026-12-24",
@@ -485,65 +683,10 @@
   },
   {
     "source": "국토교통부",
-    "category": "공공기관",
-    "title": "유료도로 통행료의 수납에 관한 공고(당진청주선, 인주~염치)",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270935&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "태화강~북울산(송정) 광역철도 건설사업 실시계획 변경(3차) 승인",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270937&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "법령·고시",
     "title": "녹색건축 인증기관 추가 지정 고시",
     "date": "2026-12-24",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270878&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "2026년도 관광도로 지정 노선",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270949&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "공공주택건설 사업계획 변경승인(의정부법조타운 A-1BL)",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270966&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "토지거래허가구역 재지정 공고",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270963&mode=view&src=text&kw=000001",
     "tags": [
       "건설",
       "공공"
@@ -572,17 +715,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "부동산투자회사 등록 신청사실 공고((주)한강제이호기업구조조정부동산투자회사)",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=271089&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
     "source": "대한건축사협회",
     "category": "최신공지",
     "title": "[공지사항] 2027년「공사감리 전문교육」운영 일정 안내",
@@ -602,72 +734,6 @@
     "tags": [
       "건설",
       "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "‘26년 대한민국 최우수 건축행정 지방정부“경상남도·대구광역시”",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092795&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "서울~홍성 40분대… 서해안 고속철도 시대 열린다",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092794&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "경의중앙선, 출퇴근길 기다림 줄이고 이용은 더 편리하게",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092793&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "새로 제작한 세계지도·대한민국전도, 국내외 교육 현장으로 보급 확대",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092792&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
-    "date": "2026-12-24",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092797&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공공기관",
-    "title": "의왕군포안산 공공주택지구 지구 지정 변경(1차) 승인",
-    "date": "2026-12-23",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270902&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
     ]
   },
   {
@@ -698,28 +764,6 @@
     "title": "[차관동정] 정의경 제2차관, “안전한 자율주행 실증으로 상용화 기반 다질 것”",
     "date": "2026-12-23",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092791&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "‘26년 상반기 항공사 서비스평가 결과",
-    "date": "2026-12-23",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092787&src=text&kw=000004",
-    "tags": [
-      "건설",
-      "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "정책·제도",
-    "title": "공실 공적임대주택, 입주기준 완화해 무주택자에게 신속히 공급 추진",
-    "date": "2026-12-23",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092786&src=text&kw=000004",
     "tags": [
       "건설",
       "정책"
@@ -1166,17 +1210,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "법령·고시",
-    "title": "일반철도 진입로 및 방재구난지역 건설공사 실시계획(변경) 고시",
-    "date": "2026-12-11",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270666&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
     "source": "CSI",
     "category": "안전",
     "title": "2026_안전점검 결과보고서 주요 질의 사례",
@@ -1265,17 +1298,6 @@
     ]
   },
   {
-    "source": "국토교통부",
-    "category": "법령·고시",
-    "title": "인천국제공항 조류유인환경 관리구역 지형도면 고시",
-    "date": "2026-12-09",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270676&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
-    ]
-  },
-  {
     "source": "대한건설협회",
     "category": "안전",
     "title": "겨울철 강수 등에 대비한 건설현장 안전관리 강화 협조요청",
@@ -1350,17 +1372,6 @@
     "tags": [
       "건설",
       "정책"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "법령·고시",
-    "title": "스마트물류센터 인증 취소 고시",
-    "date": "2026-12-07",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270644&mode=view&src=text&kw=000001",
-    "tags": [
-      "건설",
-      "공공"
     ]
   },
   {
@@ -2186,17 +2197,6 @@
     "tags": [
       "안전",
       "건설"
-    ]
-  },
-  {
-    "source": "대한건설협회",
-    "category": "최신공지",
-    "title": "[2026-7-1] 2027년 대한건설협회 건설수첩 및 달력(2종) 제작 입찰 재공고",
-    "date": "2026-11-09",
-    "url": "https://www.cak.or.kr/lay1/bbs/S1T9C11/A/1/view.do?article_seq=162402",
-    "tags": [
-      "건설",
-      "협회"
     ]
   }
 ]
